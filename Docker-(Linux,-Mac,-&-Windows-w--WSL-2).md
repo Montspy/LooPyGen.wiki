@@ -1,3 +1,5 @@
+## Setup
+
 You can open a bash terminal, then run the following to clone and build this repo:
 
 ```shell
@@ -26,7 +28,7 @@ Successfully built 5e6e99aaa565
 Successfully tagged lrc-batch:latest
 ```
 
-### Generating Images
+## Generating Images
 
 You can run the image generator and specify how many unique items you want to create.
 
@@ -52,7 +54,7 @@ The seed can also be specified on the command line. If you have a seed set in yo
 $ ./docker.sh generate --seed SomEBullMeSS --count 100
 ```
 
-### Generating Metadata
+## Generating Metadata
 
 After you generate the images and upload to IPFS, add your CID to the `.env` file and you can then generate the metadata JSON files.
 
