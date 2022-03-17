@@ -3,8 +3,8 @@
 You can open a bash terminal, then run the following to clone and build this repo:
 
 ```shell
-$ git clone https://github.com/sk33z3r/loopymint2.git
-$ cd loopymint2
+$ git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git
+$ cd LooPyGen
 $ ./docker.sh build
 Sending build context to Docker daemon  4.455MB
 Step 1/8 : FROM python:3.8-slim-buster
@@ -26,6 +26,12 @@ Removing intermediate container d0b767026eb4
  ---> 5e6e99aaa565
 Successfully built 5e6e99aaa565
 Successfully tagged lrc-batch:latest
+```
+
+### Starting the docker image
+
+```shell
+$ ./docker.sh up
 ```
 
 ## Generating Images
