@@ -22,3 +22,79 @@ The system utilizes a few parts:
 4. Add your information to the file.
     * `MINTER` should be set to the wallet address that mints the collection. Some times this is not the same as the artist.
     * `SEED` can be set to any string as a basis for generation. If you don't specify one here or in the `.env` file, one will be generated for you and stored in the `gen-stats.json` file.
+
+## Traits Primer
+
+Now, you have to understand the layer structure. This is the tedious, grunt work that I'm talking about.
+
+```python
+    {   # layer08
+        "layer_name": "Trait Display Name 01",
+        "filenames": {
+            "Item Display Name 01": "item_01.png",
+            "Item Display Name 02": "item_02.png"
+        },
+        "weights": [
+            50,
+            50
+        ]
+    }
+```
+
+This is one layer, and needs to match up to your layer folders.
+
+So, remember that the "Display Name" is what will actually appear in the metadata. So, if your `layer08` should be labeled "Head" when this is all done, you would change the first line like this
+
+```python
+        "layer_name": "Head",
+```
+
+Then you need to match up your items "Display Names" names to your filenames.
+
+```python
+        "filenames": {
+            "AFRO JAPAN BANDANA": "AFRO_JAPAN_BANDANA.png",
+            "BUNNY EARS": "BUNNY_EARS.png",
+            "CHEF HAT": "CHEF_HAT.png",
+            "COWBOY HAT": "COWBOY_HAT.png"
+        },
+```
+
+Last part, you need to give them rarities. This is the difficult part and requires some math. You have to have the same amount of "weights" that you do "filenames" So if there are 10 files for "Head", then you have to have 10 weights for "Head".
+
+The second thing is, all the weights have to equal 100. You are picking a percentage chance for an item to get selected, so the lower the number to rarer it is.
+
+The lines correlate to each other, so whatever "weight" is at the top of the list is linked to the "filename" at the top of the list. They go in order from there.
+
+So as an example from my quick set of filenames above, you would need to have weights like this:
+
+```python
+        "weights": [
+            50,
+            10,
+            10,
+            30
+        ]
+```
+
+So to put my whole example layer together, it would look like this:
+
+```python
+    {   # layer08
+        "layer_name": "Head",
+        "filenames": {
+            "AFRO JAPAN BANDANA": "AFRO_JAPAN_BANDANA.png",
+            "BUNNY EARS": "BUNNY_EARS.png",
+            "CHEF HAT": "CHEF_HAT.png",
+            "COWBOY HAT": "COWBOY_HAT.png"
+        },
+        "weights": [
+            50,
+            10,
+            10,
+            30
+        ]
+    }
+```
+
+Now keep in mind, this is an example of **one layer**. You must do this for all layers and filenames. Remember that **upper and lowercase matters a great deal**
