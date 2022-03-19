@@ -16,12 +16,12 @@ The system utilizes a few parts:
 
 ## Setting up the generator
 
-1. Copy the `traits.example.py` file and rename it to `traits.py`.
+1. Copy the `generator/traits.example.py` file and rename it to `generator/traits.py`.
 2. Edit the file according to the comments and examples to match your collection traits and items.
 3. Copy the `.env.example` file and rename it to `.env`.
 4. Add your information to the file.
-    * `MINTER` should be set to the wallet address that mints the collection. Some times this is not the same as the artist.
-    * `SEED` can be set to any string as a basis for generation. If you don't specify one here or in the `.env` file, one will be generated for you and stored in the `gen-stats.json` file.
+
+See the next sections for details on `traits.py` and `.env` setup.
 
 ## dotenv
 
