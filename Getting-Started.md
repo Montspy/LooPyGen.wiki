@@ -62,6 +62,12 @@ The output should look something like this:
 
 ## Traits Primer
 
+Firstly, rename "Collection Name" to be what you want to name your collection.
+
+```
+COLLECTION_NAME="Collection Name"
+```
+
 Now, you have to understand the layer structure. This is the tedious, grunt work that I'm talking about.
 
 ```python
