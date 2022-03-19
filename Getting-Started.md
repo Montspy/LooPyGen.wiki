@@ -27,9 +27,9 @@ See the next sections for details on `traits.py` and `.env` setup.
 
 First you need to export your account to get the necessary details to fill in the dotenv file.
 
-Go to loopring.io -> Security -> Export Account and copy the JSON provided into a safe space.
+Go to **[https://loopring.io/#](https://loopring.io/#) -> Security -> Export Account** and copy the JSON provided into a safe space.
 
-**⚠️ DO NOT SHARE THIS INFO WITH ANYONE ⚠️**
+⚠️ **DO NOT SHARE THIS INFO WITH ANYONE** ⚠️
 
 The output should look something like this:
 
@@ -45,8 +45,6 @@ The output should look something like this:
     "privateKey": "0x000000000000000000000000000000000000000000000"
 }
 ```
-
-Copy `.env.example` and rename it to `.env`, then edit the fields to match your exported data.
 
 | Variable               | Description                                                                                                      | Accepted Values                     |
 |------------------------|------------------------------------------------------------------------------------------------------------------|-------------------------------------|
