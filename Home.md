@@ -17,9 +17,9 @@ The system utilizes a few parts:
 ## Setting up the generator
 
 1. Copy the `generator/traits.example.py` file and rename it to `generator/traits.py`.
-2. Edit the file according to the comments and examples to match your collection traits and items.
+2. Edit the file according to the [notes below](#traits-primer)
 3. Copy the `.env.example` file and rename it to `.env`.
-4. Add your information to the file.
+4. Add your information to the file according to [the table below](#dotenv)
 
 See the next sections for details on `traits.py` and `.env` setup.
 
