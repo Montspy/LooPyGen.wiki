@@ -5,12 +5,6 @@ You can open a bash terminal, then run the following to clone and build this rep
 ```shell
 $ git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git
 $ cd LooPyGen
-$ ./docker.sh build
-```
-
-### Starting the docker image
-
-```shell
 $ ./docker.sh up
 ```
 
