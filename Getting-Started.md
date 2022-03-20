@@ -2,7 +2,7 @@
 
 ## About this App
 
-This is the unofficial Loopring Python Minter on Layer 2. Don't be fooled, this tool does much more than just minting!
+This is the unofficial Loopring Python Minter on Layer 2.
 
 The system utilizes a few parts:
 
