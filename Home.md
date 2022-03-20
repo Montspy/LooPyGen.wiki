@@ -21,7 +21,11 @@ The system utilizes a few parts:
 3. Copy the `.env.example` file and rename it to `.env`.
 4. Add your information to the file according to [the table below](#dotenv)
 
-See the next sections for details on `traits.py` and `.env` setup.
+### Notes About Exporting Layers
+
+* Export each layer at the same size. _Uber_ important. This guarantees alignment of all the items.
+* Do not put spaces in your file names!!! Letters, numbers, `_` or `-` only.
+* Try to make the names of the images similar to the actual name of the trait, just so it's easier for you later.
 
 ## dotenv
 
@@ -65,7 +69,7 @@ The output should look something like this:
 Firstly, rename "Collection Name" to be what you want to name your collection.
 
 ```
-COLLECTION_NAME="Collection Name"
+COLLECTION_NAME="My First NFT"
 ```
 
 Now, you have to understand the layer structure. This seems tedious, but will save a ton of work later.
