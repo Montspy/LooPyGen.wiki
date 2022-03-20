@@ -68,7 +68,7 @@ Firstly, rename "Collection Name" to be what you want to name your collection.
 COLLECTION_NAME="Collection Name"
 ```
 
-Now, you have to understand the layer structure. This is the tedious, grunt work that I'm talking about.
+Now, you have to understand the layer structure. This seems tedious, but will save a ton of work later.
 
 ```python
     {   # layer08
@@ -84,7 +84,7 @@ Now, you have to understand the layer structure. This is the tedious, grunt work
     }
 ```
 
-This is one layer, and needs to match up to your layer folders.
+The above is one layer, and needs to match up to your layer folders.
 
 So, remember that the "Display Name" is what will actually appear in the metadata. So, if your `layer08` should be labeled "Head" when this is all done, you would change the first line like this
 
@@ -92,7 +92,7 @@ So, remember that the "Display Name" is what will actually appear in the metadat
         "layer_name": "Head",
 ```
 
-Then you need to match up your items "Display Names" names to your filenames.
+Then you need to match up your items "Display Names" to your filenames.
 
 ```python
         "filenames": {
@@ -103,9 +103,9 @@ Then you need to match up your items "Display Names" names to your filenames.
         },
 ```
 
-Last part, you need to give them rarities. This is the difficult part and requires some math. You have to have the same amount of "weights" that you do "filenames" So if there are 10 files for "Head", then you have to have 10 weights for "Head".
+Last part, you need to give them rarities or "weights". You have to have the same amount of "weights" that you do "filenames" So if there are 10 files for "Head", then you have to have 10 "weights" for "Head".
 
-The second thing is, all the weights have to equal 100. You are picking a percentage chance for an item to get selected, so the lower the number to rarer it is.
+The lower the number you set, the rarer it will be.
 
 The lines correlate to each other, so whatever "weight" is at the top of the list is linked to the "filename" at the top of the list. They go in order from there.
 
