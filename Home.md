@@ -145,3 +145,42 @@ So to put my whole example layer together, it would look like this:
 ```
 
 Now keep in mind, this is an example of **one layer**. You must do this for all layers and filenames. Remember that **upper and lowercase matters a great deal**
+
+### Background Color
+
+There is a feature in the generator for `Background Color`. It essentially sets a list of RGBA color values to pick from just like `filenames`, for those that don't have or want to design backgrounds.
+
+You can setup your **first layer** to something similar to this:
+
+```python
+    {   # Background color
+        "layer_name": "Background Color",
+        "rgba": {
+            "Red":    (192,  54,  54, 255),
+            "Green":  ( 54, 192,  54, 255),
+            "Blue":   ( 54,  54, 192, 255),
+            "None":   (  0,   0,   0,   0),
+            "Black":  (  0,   0,   0, 255),
+            "White":  (255, 255, 255, 255)
+        },
+        "weights": [
+            2,
+            2,
+            2,
+            1,
+            3,
+            4
+        ],
+        "size": (4820, 4873)  # Adjust to the size of your images
+    }
+```
+
+Important things to note:
+
+* `layer_name` should be left as "Background Color" and must be the first layer in the list.
+* The `()` numbers correlate to RGBA. Minimum value is `0`, Maximum value is `255`.
+    * `R` = Red
+    * `G` = Green
+    * `B` = Blue
+    * `A` = Alpha (transparency)
+* weights should have the same amount of values just like you do for `filenames`
