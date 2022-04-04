@@ -9,17 +9,22 @@ The system utilizes a few parts:
 1. Python to generate images and metadata according to the standards for the new Layer 2 marketplace.
 2. NodeJS to pre-calculate CIDs on images and metadata files.
 3. Python to run the batch minting process.
+4. PHP to tie it all together.
 
 ## System Requirements
 
-* [Docker](https://docs.docker.com/engine/install/) or [Python](https://www.python.org/downloads/)
+* [Docker](https://docs.docker.com/engine/install/)
+* git
 
 ## Setting up the generator
 
-1. Copy the `generator/traits.example.py` file and rename it to `generator/traits.py`.
-2. Edit the file according to the [Setup Info](https://github.com/sk33z3r/LooPyGen/wiki/Image-Generator-Setup#setup-traitspy-file)
-3. Copy the `.env.example` file and rename it to `.env`.
-4. Add your information to the file according to the [Setup Info](https://github.com/sk33z3r/LooPyGen/wiki/Image-Generator-Setup#setup-env-file)
+```shell
+$ git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git
+$ cd LooPyGen
+$ ./docker.sh up
+```
+
+Then visit `http://localhost:8080` in your browser to setup your collection and minting config.
 
 ### Notes About Exporting Layers
 
