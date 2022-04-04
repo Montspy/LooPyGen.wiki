@@ -1,13 +1,22 @@
 # Setting up the generator
 
-1. Copy the `generator/traits.example.py` file and rename it to `generator/traits.py`.
-2. Copy the `.env.example` file and rename it to `.env`.
+Make sure the containers are running:
+
+```
+$ ./docker.sh up
+```
+
+Then head to `http://localhost:8080` to setup your collection and minting config.
 
 ## Notes About Exporting Layers from GIMP or Photoshop
 
 * Export each layer at the same size. _Uber_ important. This guarantees alignment of all the items.
 * Do not put spaces in your file names!!! Letters, numbers, `_` or `-` only.
 * Try to make the names of the images similar to the actual name of the trait, just so it's easier for you later.
+
+---
+
+**_NOTE: The following was written for an older version of the app. I am leaving here in case you want more info on the setup for traits on the backend, but the PHP interface will do all of this for._**
 
 ## Setup `.env` File
 
