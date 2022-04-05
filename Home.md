@@ -18,7 +18,7 @@ The system utilizes a few parts:
 
 ## Setting up the generator
 
-Detailed Windows setup instructions: [here](../Installing-WSL-2-and-Docker-on-Windows)
+Detailed Windows setup instructions: [here](Installing-WSL-2-and-Docker-on-Windows)
 
 ```shell
 $ git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git
