@@ -18,13 +18,15 @@ The system utilizes a few parts:
 
 ## Setting up the generator
 
+Detailed Windows setup instructions: [here](../Installing-WSL-2-and-Docker-on-Windows)
+
 ```shell
 $ git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git
 $ cd LooPyGen
 $ ./docker.sh up
 ```
 
-Then visit `http://localhost:8080` in your browser to setup your collection and minting config.
+Then visit [http://localhost:8080](http://localhost:8080) in your browser to setup your collection and minting config.
 
 ### Notes About Exporting Layers
 
