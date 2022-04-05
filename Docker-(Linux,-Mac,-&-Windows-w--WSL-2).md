@@ -1,6 +1,6 @@
 ## Setup
 
-Detailed Windows setup instructions: [here](../Installing-WSL-2-and-Docker-on-Windows)
+Detailed Windows setup instructions: [here](Installing-WSL-2-and-Docker-on-Windows)
 
 You can open a bash terminal, then run the following to clone and build this repo:
 
