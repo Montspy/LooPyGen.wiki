@@ -1,5 +1,5 @@
 # Install Docker Desktop
-On Windows, download and install [Docker for Windows](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
+On Windows, download and install [Docker Desktop for Windows](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
 
 # Install WSL2 and required packages
 Install Ubuntu 20.04 LTS from the [Microsoft Store](https://www.microsoft.com/store/productId/9MTTCL66CPXJ)
