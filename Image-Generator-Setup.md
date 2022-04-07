@@ -6,13 +6,30 @@ Make sure the containers are running:
 $ ./docker.sh up
 ```
 
-Then head to `http://localhost:8080` to setup your collection and minting config.
+Then head to [http://localhost:8080](http://localhost:8080) to setup your collection and minting config.
 
 ## Notes About Exporting Layers from GIMP or Photoshop
 
 * Export each layer at the same size. _Uber_ important. This guarantees alignment of all the items.
 * Do not put spaces in your file names!!! Letters, numbers, `_` or `-` only.
 * Try to make the names of the images similar to the actual name of the trait, just so it's easier for you later.
+
+## Notes About Generating Animated NFTs
+
+* The notes about exporting layers also apply to animated elements.
+* It is recommended (but not required) to export all animations at the same duration, framerate, codec and file format.
+* All animated elements should have no audio or stereo audio (mono audio is not supported).
+* The generator can export to 3 formats:
+
+| Format | Quality | File size | Compatibility | Transparency | Export time |
+| ------ | ------- | --------- | ------------- | ------------ | ----------- |
+| MP4    | Highest | Lowest    | High          | **No**       | Slow        |
+| WebM   | High    | Low       | High          | Yes, on most browsers | Slow |
+| GIF    | Medium  | **Large** | Highest       | Yes          | **Fast** (great for testing when setting up a collection) |
+
+* When enabled, thumbnails generation export the full resolution NFT and a lower quality GIF for the thumbnail.
+  * The full resolution NFT will be placed in the metadata's `animation_url` field. The GIF thumbnail will be placed in the `image` field.
+  * Some NFT marketplaces and wallets only support image file formats in the metadata `image` field (no MP4 or WebM). For compatibility, it is recommended to enable thumbnails generation.
 
 ---
 
