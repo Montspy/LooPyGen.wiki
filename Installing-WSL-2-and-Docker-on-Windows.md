@@ -13,11 +13,21 @@ Install Ubuntu 20.04 LTS from the [Microsoft Store](https://www.microsoft.com/st
 ![create-user](https://user-images.githubusercontent.com/2715455/161692997-655ca9c3-b53f-4c12-8d57-6c0723855cb0.png)
 
 3. Run these commands one at a time (you may be asked for your password):
+
+First command:
 ```
 sudo apt-get update
+```
+Second command:
+```
 sudo apt-get install docker
+```
+
+Third command:
+```
 newgrp docker
 ```
+_**NOTE**: Windows 11 users can skip the 3rd command._
 
 # Setup Docker Desktop for Windows
 
@@ -36,8 +46,13 @@ newgrp docker
 # Download and install the minter
 
 Back in Ubuntu, type these commands one at a time. The last command will take a few minutes to run.
+
+First command:
 ```
 git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git && cd LooPyGen
+
+Second command:
+```
 ./docker.sh reload
 ```
 
