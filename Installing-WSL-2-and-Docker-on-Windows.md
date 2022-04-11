@@ -50,6 +50,7 @@ Back in Ubuntu, type these commands one at a time. The last command will take a 
 First command:
 ```
 git clone --recurse-submodules https://github.com/sk33z3r/LooPyGen.git && cd LooPyGen
+```
 
 Second command:
 ```
