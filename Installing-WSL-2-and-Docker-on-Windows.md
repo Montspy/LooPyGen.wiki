@@ -24,10 +24,12 @@ sudo apt-get install docker
 ```
 
 Third command:
+
+_**NOTE**: If this command gives you an error, you can safely skip it._
+
 ```
 newgrp docker
 ```
-_**NOTE**: Windows 11 users can skip the 3rd command._
 
 # Setup Docker Desktop for Windows
 
