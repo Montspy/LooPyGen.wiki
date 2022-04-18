@@ -14,6 +14,8 @@ On Windows, download and install [Docker Desktop for Windows](https://desktop.do
 ```sh
 wsl.exe -l -v
 ```
+![wsl-version](https://user-images.githubusercontent.com/2715455/163863714-3847d964-c403-4b5d-94eb-b2b63e8a072a.png)
+
 * If `VERSION` is `1`, then run this command (replace `<ubuntu name>` with the exact name shown from the previous command):
 
 _**NOTE**: If `VERSION` is `2`, you can skip this step._
