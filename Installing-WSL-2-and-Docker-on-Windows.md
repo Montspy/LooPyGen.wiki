@@ -2,17 +2,35 @@
 On Windows, download and install [Docker Desktop for Windows](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
 
 # Install WSL2 and required packages
-Install Ubuntu 20.04 LTS from the [Microsoft Store](https://www.microsoft.com/store/productId/9MTTCL66CPXJ)
+#### 1. Install Ubuntu 20.04 LTS from the [Microsoft Store](https://www.microsoft.com/store/productId/9MTTCL66CPXJ)
 
-1. Start the Ubuntu 20.04.4 LTS application
+#### 2. Upgrade your Ubuntu installation to WSL2
+
+* Open a Command Prompt:
+
+![start-cmd](https://user-images.githubusercontent.com/2715455/163852959-2297d1f4-7207-45eb-b7f0-f7856f94d2ff.png)
+
+* Copy this command and paste it (right click in the command prompt window) to check the WSL version of your Ubuntu installation:
+```sh
+wsl.exe -l -v
+```
+* If `VERSION` is `1`, then run this command (replace `<ubuntu name>` with the exact name shown from the previous command):
+
+_**NOTE**: If `VERSION` is `2`, you can skip this step._
+```sh
+wsl.exe --set-version <ubuntu name> 2
+```
+* Close the command prompt
+
+#### 3. Start the Ubuntu 20.04.4 LTS application
 
 ![start-ubuntu](https://user-images.githubusercontent.com/2715455/161692947-7c1352dd-8aa4-4ea9-a60c-67bcb6493861.png)
 
-2. Create a user and password by following the prompt (your password will not display, this is normal)
+#### 4. Create a user and password by following the prompt (your password will not display, this is normal)
 
 ![create-user](https://user-images.githubusercontent.com/2715455/161692997-655ca9c3-b53f-4c12-8d57-6c0723855cb0.png)
 
-3. Run these commands one at a time (you may be asked for your password):
+#### 5. Run these commands one at a time (you may be asked for your password):
 
 First command:
 ```
