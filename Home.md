@@ -13,8 +13,8 @@ The system utilizes a few parts:
 
 ## System Requirements
 
-* [Docker](https://docs.docker.com/engine/install/)
-* git
+* Install [Docker Desktop](https://docs.docker.com/engine/install/)
+* Install [git](https://git-scm.com/downloads)
 
 ## Setting up the generator
 
