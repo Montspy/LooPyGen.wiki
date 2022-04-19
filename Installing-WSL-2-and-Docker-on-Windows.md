@@ -63,6 +63,8 @@ newgrp docker
 
 3. Still under settings, go to Resources (1), WSL INTEGRATION (2), check the "Ubuntu20.04LTS" box (3). Hit "Apply & Restart" to save the settings
 
+_**NOTE**: If Ubuntu doesn't appear, you need to [upgrade your Ubuntu installation to WSL2](#2-upgrade-your-ubuntu-installation-to-wsl2)._
+
 ![docker-setting-resources](https://user-images.githubusercontent.com/2715455/161693081-2692cf59-fe40-41e1-b3fc-c89f071b13b6.png)
 
 # Download and install the minter
