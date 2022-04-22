@@ -1,6 +1,24 @@
 # Install Docker Desktop
 On Windows, download and install [Docker Desktop for Windows](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe)
 
+**Troubleshooting:** 
+
+If you encounter "Hardware assisted virtualization and data execution protection must be enabled in the BIOS" you may need to enable virtualization in the bios settings. 
+
+![2022-04-21 21_20_44-Window](https://user-images.githubusercontent.com/56327884/164583784-58148494-9e6b-477e-a7ae-cfc401213d71.png)
+
+1. Before enabling check whether your computer has enabled virtualization Windows 10.
+
+2. Open Task Manager, and go to the Performance.
+
+3. On the bottom right, you can see Virtualization and check whether it is enabled or disabled.
+
+![ctrld](https://user-images.githubusercontent.com/56327884/164584023-399f6721-52ef-4a9a-923e-7b6cb91bd734.png)
+
+4. If disabled. Follow the steps in the link below.
+
+https://www.minitool.com/news/enable-virtualization-windows-10.html
+
 # Install WSL2 and required packages
 #### 1. Install Ubuntu 20.04 LTS from the [Microsoft Store](https://www.microsoft.com/store/productId/9MTTCL66CPXJ)
 
@@ -66,6 +84,8 @@ newgrp docker
 _**NOTE**: If Ubuntu doesn't appear, you need to [upgrade your Ubuntu installation to WSL2](#2-upgrade-your-ubuntu-installation-to-wsl2)._
 
 ![docker-setting-resources](https://user-images.githubusercontent.com/2715455/161693081-2692cf59-fe40-41e1-b3fc-c89f071b13b6.png)
+
+
 
 # Download and install the minter
 
