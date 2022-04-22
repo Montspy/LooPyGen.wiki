@@ -42,8 +42,7 @@ cp minter/.env.loopygen .env
   * `ARTIST` (optional)
   * You can ignore the rest
 
-![env-mint](https://user-images.githubusercontent.com/2715455/164617857-3b05f634-ebfc-49ec-bf68-bf87aba4db6c.png)
-
+![env-minter](https://user-images.githubusercontent.com/2715455/164644755-503450f0-1973-4645-a038-aa2c9678f279.png)
 
 ## Prepare metadata
 
