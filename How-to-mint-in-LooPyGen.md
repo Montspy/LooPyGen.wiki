@@ -93,7 +93,7 @@ Reply `y` and hit enter at the fee prompt (this is a test mint, no cost will inc
 * If the CIDs match, you can go ahead and mint for real with the same command, without `--testmint`
 
 ```sh
-./docker.sh mint --json generated/metadata-cids.json --amount 1 --testmint
+./docker.sh mint --json generated/metadata-cids.json --amount 1
 ```
 
 ![mint-forreal](https://user-images.githubusercontent.com/2715455/164634158-2af11a71-19cb-462e-a7d5-2c74b0d9554a.png)
